@@ -1,0 +1,3 @@
+RI-1,Raiyan,Male,22,raiyan@iclod.com,01719359884,Jashore,Boss
+R-9,Raku,Male,10,r,32423,r,Under-Boss
+R-10,Shaikh,Male,22,s@gmail.com,01987832748,dhaka,Under-Boss

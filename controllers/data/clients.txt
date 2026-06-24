@@ -1,0 +1,3 @@
+C-7,Raiyan,Male,2,r,1,J,Gold
+C-2,Shadman,Male,22,shadman@gmail.com,01771737438,Dhaka,Gold
+C-9,r,Male,1,r,1,g,Platinum
